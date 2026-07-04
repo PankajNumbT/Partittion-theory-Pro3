@@ -1,0 +1,18 @@
+Ramanujan Laboratory 6.0 Validation Log
+========================================
+
+1. Python syntax: PASS (`python -m py_compile app.py`).
+2. Live Streamlit health endpoint: PASS.
+3. Streamlit AppTest route smoke test: PASS for all 21 application routes.
+4. Lambert page render and default calculation: PASS; no Streamlit exception.
+5. Special theta parser tests: PASS for theta_3, theta_4, normalized theta_2*, chi, and phi(-q).
+6. Offline sequence lookup: PASS; 1/f_1 identified locally as the partition-number generating function.
+7. Verified dissection database: 22 entries loaded and each retained its independent coefficient-verification flag.
+8. Composite test: exact 3-dissection routine returned success for f_1^2/f_2 - f_1^6/f_2^3.
+9. Special-theta automatic dissection: coefficient fallback rendered without exception.
+10. Windows launcher: cross-compiled as a PE32+ x86-64 Windows executable.
+11. Windows offline wheelhouse: dependency resolution completed successfully for CPython 3.12 win_amd64.
+
+Important limitation
+--------------------
+The Windows EXE launcher includes all Python package wheels but not the Microsoft Windows Python interpreter itself. A 64-bit Python 3.12 installation is required once on the computer. After that prerequisite, the bundled environment setup is offline.
